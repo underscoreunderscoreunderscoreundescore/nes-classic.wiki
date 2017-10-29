@@ -1,0 +1,1 @@
+**NOTE** Please only use this if you have perviously bought the games in the past!
